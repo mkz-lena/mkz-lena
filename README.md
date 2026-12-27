@@ -1,14 +1,16 @@
+<img align="right" width="200" src="https://raw.githubusercontent.com/mkz-lena/mkz-lena/main/lena.gif" />
+
 ## Hi there 👋
 
 I'm Lena, a hobby developer into red team, low-level systems and jailbreaking/reverse engineering.
 
-- 🛠️ I normally write code in **C++**, **Objective-C** or **Swift**
-- 🔓 I write exploit code (mostly kernel-level, after acquiring KR/W, especially for iOS).
-- 🍎 I'm into Hackintoshing (macOS Tahoe 26.7.5)
-- 🎮 I mod various consoles — **3DS**, **Nintendo Switch**, **PS4** and a bunch of others
-- 🧩 I wrote one or another macOS driver
-- 🐧 I use **Linux (Arch)** and **macOS** (Hackintosh) as my daily drivers
-- 🖥️ I self-host most of my projects on my own Arch Linux VPS
+- I normally write code in **C++**, **Objective-C** or **Swift**
+- I write exploit code (mostly kernel-level, after acquiring KR/W, especially for iOS).
+- I'm into Hackintoshing (macOS Tahoe 26.7.5)
+- I mod various consoles — **3DS**, **Nintendo Switch**, **PS4** and a bunch of others
+- I wrote one or another macOS driver
+- I use **Linux (Arch)** and **macOS** (Hackintosh) as my daily drivers
+- I self-host most of my projects on my own Arch Linux VPS
 
 ### What I'm building
 - **DopaminePlus** — a self-built iOS jailbreak with full root access
